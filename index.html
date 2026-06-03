@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Electricity-Bill-Genrator</title>
+    <link rel="stylesheet" href="index.css">
+</head>
+<body>
+       <div class="container">
+        <div class="main">
+            <h1>Electricity Bill Generator</h1>
+            <div class="box">
+                <div class="input-1">
+                    <label for="units">Enter Units Consumed:</label>
+                    <input type="number" id="unit">
+                </div>
+                <div class="input-2">
+                    <label for="rate">Rate of unit</label>
+                    <input type="number" id="rate">
+                </div>
+                <div class="results">
+                    <h2>Electricity Bill:</h2>
+                    <p class="result" id="result"></p>
+                </div>
+                <div class="buttonss">
+                    <button onclick="calculateBill()">Calculate Bill</button>
+                    <button onclick="resetBill()">Reset Form</button>
+                </div>
+                
+            </div>
+        </div>
+
+       </div>
+         <script src="index.js"></script>
+</body>
+</html>
